@@ -612,7 +612,7 @@ if (token) {
 | Git, GitHub, Figma, Jira, Postman | Git y GitHub verificados; Figma usado en el diseño inicial; Jira no se usó; uso de Postman [A CONFIRMAR] |
 | — | Sumados: ZXing, Cloudinary, Leaflet, Vitest, Playwright, Docker |
 
-### Por qué las elegimos (diapositivas 11 a 13)
+### Por qué las elegimos (diapositivas 13 a 15)
 
 **[DOCUMENTADA]** está escrito en el proyecto. **[INFERIDA]** es un motivo razonable que no quedó registrado: confírmenlo entre los cuatro antes de decirlo.
 
@@ -632,7 +632,7 @@ if (token) {
 | SMTP / Brevo | Cambiar de proveedor es configuración; Render bloquea otros puertos | [DOCUMENTADA: `DEPLOY_DEMO.md`] |
 | OpenStreetMap | Sin clave ni costo | [INFERIDA] |
 
-Las librerías (diapositivas 14 y 15) se presentan por **lo que hacen**. No hay registro de que se hayan comparado con otras: si preguntan, no inventen una comparación.
+Las librerías (diapositivas 16 y 17) se presentan por **lo que hacen**. No hay registro de que se hayan comparado con otras: si preguntan, no inventen una comparación.
 
 ### Lo que tenés que saber
 
@@ -1051,6 +1051,10 @@ const intervalo = setInterval(() => { /* vuelve a pedir las métricas */ }, 2000
 | **Fases con plan** | Encaja con el trabajo asistido por IA: instrucciones acotadas y revisables | Menos ceremonias y métricas del equipo |
 | Scrum completo | Seguimiento y estimación | Requiere constancia en reuniones y tablero |
 | Cascada | Todo definido antes | Rígido ante cambios, que hubo muchos |
+
+**Por qué se eligió Scrum (diapositiva 6):** gestionar requisitos cambiantes, entregar antes una versión usable y mantener comunicación constante. [DOCUMENTADA: PP2, 3.1] La comparación de la diapositiva con cascada es [INFERIDA]: confírmenla.
+
+La diapositiva 11 compara arquitecturas con la tabla de 5.1: la elección está en el PP2; la comparación es [INFERIDA].
 
 **Se sacrifica:** medir velocidad y comparar contra la estimación del PP2.
 **30 segundos:** "Planificamos con Scrum, pero al desarrollar nos resultó mejor trabajar por fases cortas en reuniones conjuntas: planificar, implementar, probar y recién avanzar."
