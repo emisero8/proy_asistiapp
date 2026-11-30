@@ -1,6 +1,6 @@
 # AsistíAPP — Machete
 
-**40 min** = diapositivas 18 (17:20 + margen; 19–24 son respaldo) · demo 12 · preguntas 10
+**40 min** = diapositivas 21 min (la 1 a la 24 en 20:20 + margen; 25 a 30 son respaldo) · demo 12 · preguntas 7
 
 ## En una frase
 Web para vender entradas con código QR y controlar el ingreso: el comprador paga sin crear cuenta, recibe un QR y cada entrada sirve **una sola vez**.
@@ -79,7 +79,7 @@ Sin modo sin conexión ni reserva de cupo · carreras en edición de tandas, cr�
 | 9–10 | Métricas | Evento preparado |
 | 10–11 | Auditoría | Recargar y filtrar |
 
-**Plan B:** entrada de reserva ya paga · código manual · video grabado · capturas (diapositivas 19–24). **No depurar en vivo.**
+**Plan B:** entrada de reserva ya paga · código manual · video grabado · capturas (diapositivas 25–30). **No depurar en vivo.**
 
 ## Respuesta segura
 **Directo → motivo → costo.** Si no saben: "No lo verificamos y preferimos no inventar."

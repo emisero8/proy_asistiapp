@@ -36,10 +36,10 @@ import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.when;
 
 /**
- * Elegir la URL de checkout correcta importa: con credenciales de un usuario de
- * prueba, MercadoPago solo completa el pago en sandbox_init_point — init_point
- * (el "de producción") devuelve un error de acceso. Encontrado al probar la
- * integración real con una cuenta de prueba (Fase MercadoPago).
+ * Elegir la URL de checkout correcta importa: MercadoPago devuelve init_point y
+ * sandbox_init_point, y se usa siempre el primero. En octubre el pago de prueba
+ * solo se completaba en el de sandbox; el 30/11/2026 ese checkout empezó a fallar
+ * al ingresar con el comprador de prueba y el normal aprobó el mismo cobro.
  */
 @ExtendWith(MockitoExtension.class)
 class MercadoPagoServiceTest {
@@ -77,14 +77,14 @@ class MercadoPagoServiceTest {
     }
 
     @Test
-    void crearPreferencia_conSandboxInitPoint_usaElDeSandbox() throws Exception {
+    void crearPreferencia_conLaCuentaDeLaPlataforma_usaElInitPointAunqueVengaElDeSandbox() throws Exception {
         stubConfigValida();
         when(preferenceClient.create(any(PreferenceRequest.class)))
                 .thenReturn(preferenciaCon("https://www.mercadopago.com.ar/x", "https://sandbox.mercadopago.com.ar/x"));
 
         var resultado = mercadoPagoService.crearPreferencia(orden());
 
-        assertThat(resultado.initPoint()).isEqualTo("https://sandbox.mercadopago.com.ar/x");
+        assertThat(resultado.initPoint()).isEqualTo("https://www.mercadopago.com.ar/x");
     }
 
     @Test
