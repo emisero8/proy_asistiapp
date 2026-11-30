@@ -3,3 +3,6 @@
 
 # Logs del backend (logging.file.name)
 /backend/logs/
+
+# Archivos temporales de Office mientras un documento está abierto
+~$*

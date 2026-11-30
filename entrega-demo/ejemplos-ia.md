@@ -1,6 +1,6 @@
 # Ejemplos reales de trabajo con IA
 
-Material para la sección 6 de la guía y las diapositivas 19 y 20. **Para elegir y confirmar.**
+Material para la sección 6 de la guía y las diapositivas 21 y 22. **Para elegir y confirmar.**
 
 - Fuente: historial local de Claude Code (16/08 a 27/11) y de Antigravity (13–14/08) **de la PC de Felipe**. El equipo indicó que casi todos usaron esa cuenta.
 - Las citas son textuales, con sus errores de tipeo. En una diapositiva se pueden corregir solo la ortografía y los acentos, o recortar con "(…)".
@@ -58,5 +58,5 @@ Material para la sección 6 de la guía y las diapositivas 19 y 20. **Para elegi
 ## 4. Confirmado por el equipo (27/11)
 
 - Los cuatro usaron IA casi siempre desde la cuenta de Felipe: estos ejemplos representan el trabajo del equipo.
-- Diapositiva 19: ejemplos 1.1 y 1.3. Diapositiva 20: errores B y C.
+- Diapositiva 21: ejemplos 1.1 y 1.3. Diapositiva 22: errores B y C.
 - Preséntenlos como "así trabajamos", sin atribuir cada cita a otra persona de la que la escribió.

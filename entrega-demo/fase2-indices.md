@@ -4,9 +4,9 @@
 
 | Bloque | Duración |
 |---|---|
-| Diapositivas (20:20 + 0:40 de margen) | 21:00 |
+| Diapositivas (21:40 + 0:20 de margen) | 22:00 |
 | Demo en vivo (11:00 + 1:00 de margen) | 12:00 |
-| Preguntas | 7:00 |
+| Preguntas | 6:00 |
 | **Total** | **40:00** |
 
 ## 2. Índice de la guía de estudio (`guia-estudio.md`)
@@ -70,32 +70,34 @@ Quién habla: lo reparten ustedes más adelante.
 | 3 | La solución | Venta, QR y control en una web | 0:50 | 2:10 |
 | 4 | Usuarios | Cinco perfiles y qué hace cada uno | 0:50 | 3:00 |
 | 5 | Un sistema de información | Qué decisiones permite tomar | 0:50 | 3:50 |
-| 6 | Planificación | De marzo a noviembre | 1:00 | 4:50 |
-| 7 | Planificado y construido | 28 casos de uso: coincidencias y diferencias | 1:00 | 5:50 |
-| 8 | Arquitectura | Cómo se conectan las piezas | 1:20 | 7:10 |
-| 9 | Backend en capas | Cómo está formado el proyecto | 0:50 | 8:00 |
-| 10 | Modelo de datos | Evento, tanda, entrada y orden | 1:00 | 9:00 |
-| 11 | Tecnologías: frontend | Qué es y por qué: React, TypeScript, Vite, Tailwind | 0:35 | 9:35 |
-| 12 | Tecnologías: backend | Qué es y por qué: Java, Spring Boot, Security, JPA | 0:35 | 10:10 |
-| 13 | Base de datos y servicios externos | PostgreSQL, Mercado Pago, Cloudinary, correo, mapas | 0:40 | 10:50 |
-| 14 | Librerías del frontend | Qué es cada una y para qué | 0:35 | 11:25 |
-| 15 | Librerías del backend | Qué es cada una y para qué | 0:35 | 12:00 |
-| 16 | Pruebas y despliegue | Herramientas de prueba y publicación | 0:30 | 12:30 |
-| 17 | Decisiones: la base | Por qué esta arquitectura y qué resignamos | 0:50 | 13:20 |
-| 18 | Decisiones: el negocio | Sesión, QR, pagos y créditos | 1:20 | 14:40 |
-| 19 | IA: cómo trabajamos | Herramientas y contexto por especialidad | 1:20 | 16:00 |
-| 20 | IA: cómo controlamos | Instrucciones precisas, revisión y pruebas | 1:00 | 17:00 |
+| 6 | Metodología: Scrum | Por qué lo elegimos y cómo lo usamos | 1:00 | 4:50 |
+| 7 | Planificación | De marzo a noviembre | 0:40 | 5:30 |
+| 8 | Planificado y construido | 28 casos de uso: coincidencias y diferencias | 1:00 | 6:30 |
+| 9 | Arquitectura | Cómo se conectan las piezas | 1:20 | 7:50 |
+| 10 | Backend en capas | Cómo está formado el proyecto | 0:50 | 8:40 |
+| 11 | Por qué esta arquitectura | Comparación con otras opciones | 0:50 | 9:30 |
+| 12 | Modelo de datos | Evento, tanda, entrada y orden | 1:00 | 10:30 |
+| 13 | Tecnologías: frontend | Qué es y por qué: React, TypeScript, Vite, Tailwind | 0:35 | 11:05 |
+| 14 | Tecnologías: backend | Qué es y por qué: Java, Spring Boot, Security, JPA | 0:35 | 11:40 |
+| 15 | Base de datos y servicios externos | PostgreSQL, Mercado Pago, Cloudinary, correo, mapas | 0:40 | 12:20 |
+| 16 | Librerías del frontend | Qué es cada una y para qué | 0:35 | 12:55 |
+| 17 | Librerías del backend | Qué es cada una y para qué | 0:35 | 13:30 |
+| 18 | Pruebas y despliegue | Herramientas de prueba y publicación | 0:30 | 14:00 |
+| 19 | Decisiones: la base | Por qué esta arquitectura y qué resignamos | 0:40 | 14:40 |
+| 20 | Decisiones: el negocio | Sesión, QR, pagos y créditos | 1:20 | 16:00 |
+| 21 | IA: cómo trabajamos | Herramientas y contexto por especialidad | 1:20 | 17:20 |
+| 22 | IA: cómo controlamos | Instrucciones precisas, revisión y pruebas | 1:00 | 18:20 |
 | — | **Demo en vivo** | | 12:00 | |
-| 21 | Seguridad | Por qué una entrada no se usa dos veces | 1:00 | 18:00 |
-| 22 | Desafíos | Problemas reales y cómo se resolvieron | 1:00 | 19:00 |
-| 23 | Estado y mejoras | Qué está, qué falta, qué sigue | 1:00 | 20:00 |
-| 24 | Cierre | Lo aprendido | 0:20 | 20:20 |
+| 23 | Seguridad | Por qué una entrada no se usa dos veces | 1:00 | 19:20 |
+| 24 | Desafíos | Problemas reales y cómo se resolvieron | 1:00 | 20:20 |
+| 25 | Estado y mejoras | Qué está, qué falta, qué sigue | 1:00 | 21:20 |
+| 26 | Cierre | Lo aprendido | 0:20 | 21:40 |
 
 El acumulado cuenta solo diapositivas.
 
-La diapositiva 7 presenta los 28 casos de uso así: 17 coinciden, 10 tienen diferencias y 1 no está.
+La diapositiva 8 presenta los 28 casos de uso así: 17 coinciden, 10 tienen diferencias y 1 no está.
 
-Después del cierre hay seis diapositivas de respaldo (25 a 30) con capturas, una por paso de la demo. No suman tiempo.
+Después del cierre hay seis diapositivas de respaldo (27 a 32) con capturas, una por paso de la demo. No suman tiempo.
 
 ## 4. Guion de la demo (adelanto)
 
@@ -113,4 +115,4 @@ Riesgo principal: el pago de prueba y el arranque en frío del servidor. El plan
 ## 5. Lo que tienen que confirmar antes de que entre en la presentación
 
 - Los **motivos** de las decisiones que no estén documentados (los voy a marcar en la guía para que los validen).
-- Para las diapositivas 19 y 20: dos o tres ejemplos reales de instrucciones que dieron y de errores de la IA que corrigieron.
+- Para las diapositivas 21 y 22: dos o tres ejemplos reales de instrucciones que dieron y de errores de la IA que corrigieron.
