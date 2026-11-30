@@ -162,17 +162,11 @@ public class MercadoPagoService {
                     ? preferenceClient.create(request.build())
                     : preferenceClient.create(request.build(), opciones(accessToken));
             log.info("Preferencia MP creada: id={}, externalReference={}", preferencia.getId(), orden.externalReference());
-            // Cuenta de la plataforma con credenciales de prueba: MercadoPago solo completa el pago en
-            // sandbox_init_point (el init_point "de producción" devuelve error de acceso); con credenciales
-            // reales ese campo viene vacío. Cuenta de un Organizador (OAuth, aplicación de producción):
-            // MercadoPago devuelve las dos URLs pero la de sandbox no puede cobrar dinero real, así que
-            // se usa siempre la normal.
-            boolean cuentaDelOrganizador = accessToken != null;
-            String urlCheckout = (!cuentaDelOrganizador
-                    && preferencia.getSandboxInitPoint() != null && !preferencia.getSandboxInitPoint().isBlank())
-                    ? preferencia.getSandboxInitPoint()
-                    : preferencia.getInitPoint();
-            return new PreferenciaCreada(preferencia.getId(), urlCheckout);
+            // MercadoPago devuelve init_point y sandbox_init_point; se usa siempre el normal. Con la
+            // cuenta de un Organizador, el de sandbox no puede cobrar dinero real. Con la de la plataforma
+            // y credenciales de prueba, el de sandbox falla al ingresar con el comprador de prueba
+            // (verificado el 30/11/2026) y el normal aprueba el pago.
+            return new PreferenciaCreada(preferencia.getId(), preferencia.getInitPoint());
         } catch (MPApiException e) {
             log.error("MercadoPago rechazó la preferencia ({}): {}", e.getStatusCode(), e.getApiResponse().getContent());
             throw new PasarelaPagoException("No pudimos iniciar el pago con MercadoPago. Intentá de nuevo en unos minutos.");
