@@ -1,6 +1,6 @@
 # AsistíAPP — Guion de la demo en vivo
 
-**Duración:** 11:00 de recorrido + 1:00 de margen = 12:00. **Dónde:** demo online. **Cuándo:** entre las diapositivas 14 y 15.
+**Duración:** 11:00 de recorrido + 1:00 de margen = 12:00. **Dónde:** demo online. **Cuándo:** entre las diapositivas 20 y 21.
 
 | | Dirección |
 |---|---|
@@ -71,7 +71,7 @@ Cargar y verificar **antes** (no dar por hecho que están).
 - [ ] Datos móviles listos para compartir internet si falla la red del instituto.
 
 ### Durante las diapositivas
-- [ ] **En la diapositiva 10 y otra vez en la 13**, alguien que no esté hablando recarga la lista de eventos. El servidor se duerme tras un rato sin uso y la exposición dura más que eso.
+- [ ] **En la diapositiva 10 y otra vez en la 19**, alguien que no esté hablando recarga la lista de eventos. El servidor se duerme tras un rato sin uso y la exposición dura más que eso.
 
 ## 5. Recorrido
 
@@ -149,7 +149,7 @@ Si la cámara no anda: **Ingresar código manualmente**, pegar el código que em
 | Señalar publicación, venta manual, ingreso validado e ingreso rechazado | "Ahí está todo lo que acabamos de hacer, incluido el segundo escaneo rechazado." |
 | Filtrar por rol **Staff QR** o por acción | "Se puede filtrar por persona, acción y fecha." |
 
-**Cierre:** *"Eso es el circuito completo: publicar, comprar, ingresar y controlar. Volvemos a la presentación para contar cómo se protege la entrada."* → diapositiva 15.
+**Cierre:** *"Eso es el circuito completo: publicar, comprar, ingresar y controlar. Volvemos a la presentación para contar cómo se protege la entrada."* → diapositiva 21.
 
 ## 6. Plan B
 
@@ -169,7 +169,7 @@ Regla: **no depurar en vivo.** Si algo no responde en 30 segundos, pasen al plan
 | La publicación falla | Leer el mensaje (contacto o créditos); si no se resuelve, usar el evento B | — |
 | Se cae internet del lugar | Compartir datos del celular | — |
 | Se cae todo | **Reproducir el video grabado** y narrarlo | "Les mostramos el recorrido grabado sobre la misma demo." |
-| Se cae todo y no hay video | **Diapositivas 19 a 24** (capturas con datos inventados, una por paso) y volver a la 15 | "Les mostramos el recorrido en capturas." |
+| Se cae todo y no hay video | **Diapositivas 25 a 30** (capturas con datos inventados, una por paso) y volver a la 21 | "Les mostramos el recorrido en capturas." |
 | El proyector falla | Mostrar desde la PC y los celulares a la mesa | — |
 
 ## 7. Después de la defensa

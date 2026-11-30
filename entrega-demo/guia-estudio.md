@@ -612,6 +612,28 @@ if (token) {
 | Git, GitHub, Figma, Jira, Postman | Git y GitHub verificados; Figma usado en el diseño inicial; Jira no se usó; uso de Postman [A CONFIRMAR] |
 | — | Sumados: ZXing, Cloudinary, Leaflet, Vitest, Playwright, Docker |
 
+### Por qué las elegimos (diapositivas 11 a 13)
+
+**[DOCUMENTADA]** está escrito en el proyecto. **[INFERIDA]** es un motivo razonable que no quedó registrado: confírmenlo entre los cuatro antes de decirlo.
+
+| Tecnología | Motivo en la presentación | Respaldo |
+|---|---|---|
+| Java 17 | Tipado fuerte y buen manejo de pedidos simultáneos | [DOCUMENTADA: PP2 3.5] |
+| Spring Boot | API web, transacciones y seguridad resueltas | [DOCUMENTADA: PP2 3.5] |
+| Spring Security | Roles, token y contraseñas con BCrypt | Lo que hace está verificado en el código; el motivo de elegirlo es [INFERIDA] |
+| Spring Data JPA / Hibernate | Evita escribir consultas comunes y permite bloquear filas | [INFERIDA] |
+| PostgreSQL | ACID, bloqueo de filas, gratuita y en la nube | [DOCUMENTADA: PP2] |
+| React | Componentes reutilizables; el prototipo ya estaba en React | React y el prototipo, [DOCUMENTADA]; la ventaja, [INFERIDA] |
+| TypeScript | Errores antes de ejecutar | [INFERIDA] |
+| Vite | Arranque y recarga rápidos; empaqueta para publicar | [INFERIDA] |
+| Tailwind CSS | Un mismo diseño, claro y oscuro, celular y PC | PP2 decía "Tailwind o Bootstrap"; el motivo es [INFERIDA] |
+| Mercado Pago Checkout Pro | Muy usado acá; no tocamos tarjetas | [DOCUMENTADA]; no se comparó formalmente con otras pasarelas |
+| Cloudinary | Las imágenes no quedan en nuestro servidor | [INFERIDA] |
+| SMTP / Brevo | Cambiar de proveedor es configuración; Render bloquea otros puertos | [DOCUMENTADA: `DEPLOY_DEMO.md`] |
+| OpenStreetMap | Sin clave ni costo | [INFERIDA] |
+
+Las librerías (diapositivas 14 y 15) se presentan por **lo que hacen**. No hay registro de que se hayan comparado con otras: si preguntan, no inventen una comparación.
+
 ### Lo que tenés que saber
 
 - Para cada tecnología principal, una frase: qué es y para qué se usa **acá**.
